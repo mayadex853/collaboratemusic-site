@@ -154,9 +154,9 @@ a.card{text-decoration:none}
 .grid-note{margin-top:22px;font-size:14px;color:var(--mute)}
 
 /* REEL */
-.reel{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
-@media (max-width:1000px){.reel{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:480px){.reel{grid-template-columns:1fr}}
+.reel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media (max-width:1000px){.reel{grid-template-columns:repeat(2,minmax(0,1fr))}.reel .clip:first-child{grid-column:span 2}}
+@media (max-width:480px){.reel{grid-template-columns:1fr}.reel .clip:first-child{grid-column:auto}}
 .clip{text-decoration:none;display:grid;gap:10px}
 .clip-img{position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--slate);border:1px solid rgba(255,255,255,.06)}
 .clip-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s,filter .5s;filter:brightness(.8)}
@@ -404,7 +404,7 @@ body{padding-bottom:calc(112px + env(safe-area-inset-bottom,0px))}
       <p class="lede">Trailers, promos, spots and in-show uses for the biggest names in film, TV and sports.</p>
     </div>
     <div class="grid">
-      <figure class="card has-acts"><img src="img/runner.jpg" alt="Runner poster"><div class="card-acts"><button class="act" type="button" data-play="midnight-rider" aria-label="Play the song"><span class="i-play" aria-hidden="true"></span>Play song</button></div><figcaption><span class="tag">Feature Film</span><strong>Runner</strong><small>Angel Studios</small><span class="trk">&ldquo;Midnight Rider&rdquo;</span></figcaption></figure>
+      <figure class="card has-acts"><img src="img/runner.jpg" alt="Runner poster"><div class="card-acts"><button class="act" type="button" data-video="yt:m8JUmBgHejI" aria-label="Watch the trailer"><span class="i-film" aria-hidden="true"></span>Watch trailer</button><button class="act" type="button" data-play="midnight-rider" aria-label="Play the song"><span class="i-play" aria-hidden="true"></span>Play song</button></div><figcaption><span class="tag">Feature Film</span><strong>Runner</strong><small>Angel Studios</small><span class="trk">&ldquo;Midnight Rider&rdquo;</span></figcaption></figure>
       <figure class="card has-acts"><img src="img/wwe-unreal.jpg" alt="WWE: Unreal poster"><div class="card-acts"><button class="act" type="button" data-play="my-way" aria-label="Play the song"><span class="i-play" aria-hidden="true"></span>Play song</button></div><figcaption><span class="tag">Series</span><strong>WWE: Unreal</strong><small>Netflix</small><span class="trk">&ldquo;My Way&rdquo;</span></figcaption></figure>
       <figure class="card has-acts"><img src="img/gunpowder-milkshake.jpg" alt="Gunpowder Milkshake poster"><div class="card-acts"><button class="act" type="button" data-video="yt:YLMT5uXjFLY" aria-label="Watch the trailer"><span class="i-film" aria-hidden="true"></span>Watch trailer</button><button class="act" type="button" data-play="bad-to-the-bone" aria-label="Play the song"><span class="i-play" aria-hidden="true"></span>Play song</button></div><figcaption><span class="tag">Trailer</span><strong>Gunpowder Milkshake</strong><small>Netflix</small><span class="trk">&ldquo;Bad to the Bone&rdquo;</span></figcaption></figure>
       <figure class="card has-acts"><img src="img/doctor-odyssey.jpg" alt="Doctor Odyssey poster"><div class="card-acts"><button class="act" type="button" data-play="sh-boom" aria-label="Play the song"><span class="i-play" aria-hidden="true"></span>Play song</button></div><figcaption><span class="tag">Promos</span><strong>Doctor Odyssey</strong><small>ABC</small><span class="trk">&ldquo;Sh-Boom&rdquo;</span></figcaption></figure>
@@ -431,6 +431,7 @@ body{padding-bottom:calc(112px + env(safe-area-inset-bottom,0px))}
       <p class="lede">Hear our music in the final cut.</p>
     </div>
     <div class="reel">
+      <a class="clip" href="https://www.youtube.com/watch?v=m8JUmBgHejI" target="_blank" rel="noopener" data-video="yt:m8JUmBgHejI"><div class="clip-img"><img src="img/yt-m8JUmBgHejI.jpg" alt=""></div><b>Runner</b><span>Angel Studios final trailer &middot; &ldquo;Midnight Rider&rdquo;</span></a>
       <a class="clip" href="https://www.youtube.com/watch?v=dVLiDETfx1c" target="_blank" rel="noopener" data-video="yt:dVLiDETfx1c"><div class="clip-img"><img src="img/yt-dVLiDETfx1c.jpg" alt=""></div><b>The Handmaid&rsquo;s Tale</b><span>Season 1 trailer &middot; &ldquo;Pure As Snow (Mike Raznick Remix)&rdquo;</span></a>
       <a class="clip" href="https://www.youtube.com/watch?v=YLMT5uXjFLY" target="_blank" rel="noopener" data-video="yt:YLMT5uXjFLY"><div class="clip-img"><img src="img/yt-YLMT5uXjFLY.jpg" alt=""></div><b>Gunpowder Milkshake</b><span>Official trailer &middot; &ldquo;Bad to the Bone&rdquo;</span></a>
       <a class="clip" href="https://vimeo.com/387810702" target="_blank" rel="noopener" data-video="vm:387810702"><div class="clip-img"><img src="img/vm-picard.jpg" alt=""></div><b>Star Trek: Picard</b><span>&ldquo;Blue Skies&rdquo; trailer</span></a>
